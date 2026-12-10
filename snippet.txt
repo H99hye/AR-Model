@@ -1,0 +1,18 @@
+<model-viewer src="A2 Animation V6.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" animation-name="Spin" camera-orbit="-150.3deg 80.29deg 1.008m" field-of-view="30deg" auto-rotate>
+    <button class="Hotspot" slot="hotspot-10" data-surface="4 0 29913 29914 29915 57.558 -106.717 50.159" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Food Outlet</div>
+    </button><button class="Hotspot" slot="hotspot-24" data-surface="0 0 9165 9153 9152 7.752 7.200 -13.952" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Food Compartment</div>
+    </button><button class="Hotspot" slot="hotspot-39" data-surface="4 0 21093 21094 21095 20.762 -12.253 -7.510" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Food Bowl</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
